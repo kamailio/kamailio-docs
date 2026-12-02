@@ -1,0 +1,1383 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN""http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<TITLE>Kamailio Modules</TITLE>
+<META NAME="GENERATOR" CONTENT="Modular DocBook HTML Stylesheet Version 1.79">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="/css/docbook-index.css">
+</HEAD>
+
+<BODY>
+<H1 class="title"><a href="modules/">Kamailio Modules - v6.2.x (devel)</a></H1>
+
+<BR />
+
+	<TABLE WIDTH=98% align=center>
+	<TR bgcolor=#bbbbbb>
+		<TH align=center>Module</TH>
+		<TH align=center>Description</TH>
+		<TH align=center>Status</TH>
+	</TR>
+	<TR>
+		<TD align=center style="text-align:center" colspan=3>
+			- <a href="#A">A</a> - <a href="#B">B</a> - <a href="#C">C</a> - <a href="#D">D</a> - <a href="#E">E</a> - <a href="#F">F</a>
+			- <a href="#G">G</a> - <a href="#H">H</a> - <a href="#I">I</a> - <a href="#J">J</a> - <a href="#K">K</a> - <a href="#L">L</a>
+			- <a href="#M">M</a> - <a href="#N">N</a> - <a href="#O">O</a> - <a href="#P">P</a> - <a href="#Q">Q</a> - <a href="#R">R</a>
+			- <a href="#S">S</a> - <a href="#T">T</a> - <a href="#U">U</a> - <a href="#V">V</a> - <a href="#W">W</a> - <a href="#X">X</a>
+			- <a href="#Y">Y</a> - <a href="#Z">Z</a> -
+		</TD>
+	</TR>
+	<TR>
+		<TD align=left><a name="A"></a><a href="modules/acc.html">ACC</a></TD>
+		<TD align=left>Accounting module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/acc_diameter.html">ACC_DIAMETER</a></TD>
+		<TD align=left>Accounting module for DIAMETER backend</TD>
+		<TD align=center><span class="kmodold">alpha</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/acc_json.html">ACC_JSON</a></TD>
+		<TD align=left>Accounting module generating a JSON document pushed to MQueue</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/acc_radius.html">ACC_RADIUS</a></TD>
+		<TD align=left>Accounting module for RADIUS backend</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/alias_db.html">ALIAS_DB</a></TD>
+		<TD align=left>Database aliases module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/app_java.html">APP_JAVA</a></TD>
+		<TD align=left>Execute embedded Java applications</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/app_jsdt.html">APP_JSDT</a></TD>
+		<TD align=left>Execute embedded JavaScript scripts</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/app_lua.html">APP_LUA</a></TD>
+		<TD align=left>Execute embedded Lua scripts</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/app_lua_sr.html">APP_LUA_SR</a></TD>
+		<TD align=left>Export old Lua sr library</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/app_mono.html">APP_MONO</a></TD>
+		<TD align=left>Execute embedded managed code (e.g., C#, VisualBasic.NET, Java, Java Script)</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/app_perl.html">APP_PERL</a></TD>
+		<TD align=left>Embed execution of Perl functions</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/app_python.html">APP_PYTHON</a></TD>
+		<TD align=left>Execute embedded Python2 scripts</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/app_python3.html">APP_PYTHON3</a></TD>
+		<TD align=left>Execute embedded Python3 scripts</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/app_python3s.html">APP_PYTHON3S</a></TD>
+		<TD align=left>Execute embedded Python3 scripts - static KSR module export</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/app_ruby.html">APP_RUBY</a></TD>
+		<TD align=left>Execute embedded Ruby scripts</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/app_ruby_proc.html">APP_RUBY_PROC</a></TD>
+		<TD align=left>Embedded Ruby execution - process API</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/app_sqlang.html">APP_SQLANG</a></TD>
+		<TD align=left>Execute embedded Squirrel language scripts</TD>
+		<TD align=center><span class="kmodarc">archived</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/async.html">ASYNC</a></TD>
+		<TD align=left>Asynchronous SIP request handling functions</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/auth.html">AUTH</a></TD>
+		<TD align=left>Authentication Interface module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/auth_arnacon.html">AUTH_ARNACON</a></TD>
+		<TD align=left>Provides ENS-based authentication</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/auth_db.html">AUTH_DB</a></TD>
+		<TD align=left>Database-backend authentication module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/auth_diameter.html">AUTH_DIAMETER</a></TD>
+		<TD align=left>DIAMETER-backend authentication module</TD>
+		<TD align=center><span class="kmodold">alpha</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/auth_ephemeral.html">AUTH_EPHEMERAL</a></TD>
+		<TD align=left>User authentication with ephemeral credentials</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/auth_identity.html">AUTH_IDENTITY</a></TD>
+		<TD align=left>Identity authentication module</TD>
+		<TD align=center><span class="kmodarc">archived</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/auth_radius.html">AUTH_RADIUS</a></TD>
+		<TD align=left>RADIUS-backend authentication module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/auth_web3.html">AUTH_WEB3</a></TD>
+		<TD align=left>Blockchain-based auth with integrated ENS (Ethereum Name Service) support</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/auth_xkeys.html">AUTH_XKEYS</a></TD>
+		<TD align=left>Shared keys authentication module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/avp.html">AVP</a></TD>
+		<TD align=left>Collection of functions for handling AVPs</TD>
+		<TD align=center><span class="kmodser">from-ser</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/avpops.html">AVPOPS</a></TD>
+		<TD align=left>AVP operations module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a name="B"></a><a href="modules/benchmark.html">BENCHMARK</a></TD>
+		<TD align=left>Config file benchmarking</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/blst.html">BLST</a></TD>
+		<TD align=left>Blacklisting API for config</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a name="C"></a><a href="modules/call_control.html">CALL_CONTROL</a></TD>
+		<TD align=left>Connector to call_control application</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/call_obj.html">CALL_OBJ</a></TD>
+		<TD align=left>Assign integer ids to calls from a ring pool of values</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/carrierroute.html">CARRIERROUTE</a></TD>
+		<TD align=left>Routing extension suitable for carriers</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/cdp.html">CDP</a></TD>
+		<TD align=left>C Diameter Peer - core communication engine</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/cdp_avp.html">CDP_AVP</a></TD>
+		<TD align=left>C Diameter Peer - application extensions</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/cfg_db.html">CFG_DB</a></TD>
+		<TD align=left>Load core and module parameters from database</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/cfg_rpc.html">CFG_RPC</a></TD>
+		<TD align=left>Update core and module parameters at runtime via RPC interface</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/cfgutils.html">CFGUTILS</a></TD>
+		<TD align=left>Different config utilities</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/cfgt.html">CFGT</a></TD>
+		<TD align=left>Unit test config file execution tracing</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/cnxcc.html">CNXCC</a></TD>
+		<TD align=left>Credit control module - prepaid system</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/corex.html">COREX</a></TD>
+		<TD align=left>Core extensions via module interface</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/counters.html">COUNTERS</a></TD>
+		<TD align=left>Internal counter API for config</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/cplc.html">CPLC</a></TD>
+		<TD align=left>CPL interpreter module</TD>
+		<TD align=center><span class="kmodren">renamed</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/crypto.html">CRYPTO</a></TD>
+		<TD align=left>Cryptographic extensions for use in config</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/ctl.html">CTL</a></TD>
+		<TD align=left>Control connector for RPC interface (fifo, unixsock, tcp, udp)</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a name="D"></a><a href="modules/db_berkeley.html">DB_BERKELEY</a></TD>
+		<TD align=left>Berkeley DB driver for DB API</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/db_cassandra.html">DB_CASSANDRA</a></TD>
+		<TD align=left>Cassandra database server connector</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/db_cluster.html">DB_CLUSTER</a></TD>
+		<TD align=left>Generic database connectors clustering</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/db_flatstore.html">DB_FLATSTORE</a></TD>
+		<TD align=left>Fast writting-only text-backend for database module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/db_mongodb.html">DB_MONGODB</a></TD>
+		<TD align=left>MongoDB connector for DB APIv1</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/db_mysql.html">DB_MYSQL</a></TD>
+		<TD align=left>MYSQL-backend for database API  module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/db_oracle.html">DB_ORACLE</a></TD>
+		<TD align=left>Oracle driver for DB API</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/db_perlvdb.html">DB_PERLVDB</a></TD>
+		<TD align=left>Perl Virtual Database engine</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/db_postgres.html">DB_POSTGRES</a></TD>
+		<TD align=left>POSTGRES-backend for database API module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/db_redis.html">DB_REDIS</a></TD>
+		<TD align=left>Redis-backend for database API module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/db_sqlite.html">DB_SQLITE</a></TD>
+		<TD align=left>SQLITE-backend for database API  module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/db_text.html">DB_TEXT</a></TD>
+		<TD align=left>Text-backend for database API module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/db_unixodbc.html">DB_UNIXODBC</a></TD>
+		<TD align=left>unixODBC driver module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/db2_ldap.html">DB2_LDAP</a></TD>
+		<TD align=left>DB APIv2 connector to LDAP servers</TD>
+		<TD align=center><span class="kmodser">from-ser</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/db2_ops.html">DB2_OPS</a></TD>
+		<TD align=left>DB APIv2 config operations</TD>
+		<TD align=center><span class="kmodser">from-ser</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/debugger.html">DEBUGGER</a></TD>
+		<TD align=left>Interactive config debugger</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/dialog.html">DIALOG</a></TD>
+		<TD align=left>Dialog support module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/dialplan.html">DIALPLAN</a></TD>
+		<TD align=left>Dialplan translation module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/dispatcher.html">DISPATCHER</a></TD>
+		<TD align=left>Dispatcher (load-balancer) module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/diversion.html">DIVERSION</a></TD>
+		<TD align=left>Diversion header insertion module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/dlgs.html">DLGS</a></TD>
+		<TD align=left>Lightwight, stateless dialog tracking and statistics</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/dmq.html">DMQ</a></TD>
+		<TD align=left>Distributed Message Queue System using SIP</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/dmq_usrloc.html">DMQ_USRLOC</a></TD>
+		<TD align=left>User location replication using DMQ</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/dnssec.html">DNSSEC</a></TD>
+		<TD align=left>DNSSEC implementation for SIP routing</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/domain.html">DOMAIN</a></TD>
+		<TD align=left>Multi-domain support module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/domainpolicy.html">DOMAINPOLICY</a></TD>
+		<TD align=left>Policies to connect federations</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/drouting.html">DROUTING</a></TD>
+		<TD align=left>Yet another prefix routing module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a name="E"></a><a href="modules/enum.html">ENUM</a></TD>
+		<TD align=left>ENUM lookup module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/erlang.html">ERLANG</a></TD>
+		<TD align=left>Erlang node connector module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/evapi.html">EVAPI</a></TD>
+		<TD align=left>Network event broadcast API</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/evrexec.html">EVREXEC</a></TD>
+		<TD align=left>Execute event routes at startup on dedicated processes</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/exec.html">EXEC</a></TD>
+		<TD align=left>External application execution module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/file_out.html">FILE_OUT</a></TD>
+		<TD align=left>Logging to file from config  module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/gcrypt.html">GCRYPT</a></TD>
+		<TD align=left>Crypto functions using libgcrypt</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a name="F"></a><a href="modules/geoip.html">GEOIP</a></TD>
+		<TD align=left>GeoIP API to config file</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/geoip2.html">GEOIP2</a></TD>
+		<TD align=left>GeoIP API to config file using the new library with IPv6 support</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/group.html">GROUP</a></TD>
+		<TD align=left>User-groups module with DB-backend</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/gzcompress.html">GZCOMPRESS</a></TD>
+		<TD align=left>Compress and decompress SIP message body with zlib</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a name="H"></a><a href="modules/h350.html">H350</a></TD>
+		<TD align=left>H350 implementation</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/htable.html">HTABLE</a></TD>
+		<TD align=left>Generic Hash Table container in shared memory</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/http_client.html">HTTP_CLIENT</a></TD>
+		<TD align=left>Sync and async HTTP client using CURL library</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/http_async_client.html">HTTP_ASYNC_CLIENT</a></TD>
+		<TD align=left>Alternative async HTTP client using CURL and event libraries</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a name="I"></a><a href="modules/ims_auth.html">IMS_AUTH</a></TD>
+		<TD align=left>IMS authentication module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/ims_charging.html">IMS_CHARGING</a></TD>
+		<TD align=left>IMS charging component module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/ims_dialog.html">IMS_DIALOG</a></TD>
+		<TD align=left>IMS dialog tracking module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/ims_diameter_server.html">IMS_DIAMETER_SERVER</a></TD>
+		<TD align=left>IMS DIAMETER server module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/ims_icscf.html">IMS_ICSCF</a></TD>
+		<TD align=left>IMS ICSCF component module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/ims_ipsec_pcscf.html">IMS_IPSEC_PCSCF</a></TD>
+		<TD align=left>IMS IPSEC PCSCF module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/ims_isc.html">IMS_ISC</a></TD>
+		<TD align=left>IMS ISC component module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/ims_ocs.html">IMS_OCS</a></TD>
+		<TD align=left>IMS OCS component module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/ims_qos.html">IMS_QOS</a></TD>
+		<TD align=left>IMS Diameter Rx interface between PCSCF and PCRF functions</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/ims_qos_npn.html">IMS_QOS_NPN</a></TD>
+		<TD align=left>Enhanced IMS Diameter Rx interface between PCSCF and PCRF functions</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/ims_registrar_pcscf.html">IMS_REGISTRAR_PCSCF</a></TD>
+		<TD align=left>IMS PCSCF registrar module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/ims_registrar_scscf.html">IMS_REGISTRAR_SCSCF</a></TD>
+		<TD align=left>IMS SCSCF registrar module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/ims_usrloc_pcscf.html">IMS_USRLOC_PCSCF</a></TD>
+		<TD align=left>IMS PCSCF usrloc module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/ims_usrloc_scscf.html">IMS_USRLOC_SCSCF</a></TD>
+		<TD align=left>IMS SCSCF usrloc module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/imc.html">IMC</a></TD>
+		<TD align=left>Instant Messaging Conferencing module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/influxdbc.html">INFLUXDBC</a></TD>
+		<TD align=left>Influxdb connector module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/ipops.html">IPOPS</a></TD>
+		<TD align=left>IP and DNS related operations for configuration file</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a name="J"></a><a href="modules/jansson.html">JANSSON</a></TD>
+		<TD align=left>JSON document management using jansson library</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/janssonrpcc.html">JANSSONRPCC</a></TD>
+		<TD align=left>JSON-RPC client over netstrings using jansson library</TD>
+		<TD align=center><span class="kmodren">renamed</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/json.html">JSON</a></TD>
+		<TD align=left>JSON document management using json-c library</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/jsonrpcc.html">JSONRPCC</a></TD>
+		<TD align=left>JSON-RPC client over netstrings using json-c library</TD>
+		<TD align=center><span class="kmodren">renamed</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/jsonrpcs.html">JSONRPCS</a></TD>
+		<TD align=left>JSON-RPC server over HTTP</TD>
+		<TD align=center><span class="kmodren">renamed</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/jwt.html">JWT</a></TD>
+		<TD align=left>JSON Web Token generation and validation</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/jwt3.html">JWT3</a></TD>
+		<TD align=left>JSON Web Token generation and validation using libjwt3</TD>
+		<TD align=center><span class="kmodnew">new</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/kafka.html">KAFKA</a></TD>
+		<TD align=left>Produces and sends messages to a Kafka server</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a name="K"></a><a href="modules/kazoo.html">KAZOO</a></TD>
+		<TD align=left>Middle layer connector for Kazoo VoIP platform</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/keepalive.html">KEEPALIVE</a></TD>
+		<TD align=left>Manage SIP-based keepalive monitoring of remote peers</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/kemix.html">KEMIX</a></TD>
+		<TD align=left>Kamailio KEMI specific extensions module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/kex.html">KEX</a></TD>
+		<TD align=left>Kamailio core extensions module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a name="L"></a><a href="modules/lcr.html">LCR</a></TD>
+		<TD align=left>Least Cost Routing module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a name=""></a><a href="modules/lrkproxy.html">LRKPROXY</a></TD>
+		<TD align=left>RTP packets relay with kernel based forwarding</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/ldap.html">LDAP</a></TD>
+		<TD align=left>LDAP connector</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/log_custom.html">LOG_CUSTOM</a></TD>
+		<TD align=left>Logging to custom backends</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/log_systemd.html">LOG_SYSTEMD</a></TD>
+		<TD align=left>Logging to systemd journal</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/lost.html">LOST</a></TD>
+		<TD align=left>HELD (RFC6155) and LOST (RFC5222) location-based routing</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/lwsc.html">LWSC</a></TD>
+		<TD align=left>Websocket client connector using libwebsockets</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a name="M"></a><a href="modules/mangler.html">MANGLER</a></TD>
+		<TD align=left>SIP message mangling functions</TD>
+		<TD align=center><span class="kmodser">from-ser</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/math.html">MATH</a></TD>
+		<TD align=left>Math related operations</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/matrix.html">MATRIX</a></TD>
+		<TD align=left>Matrix operations</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/maxfwd.html">MAXFWD</a></TD>
+		<TD align=left>Max-Forward processor module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/mediaproxy.html">MEDIAPROXY</a></TD>
+		<TD align=left>NAT traversal module using mediaproxy</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/memcached.html">MEMCACHED</a></TD>
+		<TD align=left>Memcached connector module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/misc_radius.html">MISC_RADIUS</a></TD>
+		<TD align=left>Generic RADIUS functions, replaces avp_radius, uri_radius and group_radius</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/microhttpd.html">MICROHTTPD</a></TD>
+		<TD align=left>HTTP server using libmicrohttpd</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/misctest.html">MISCTEST</a></TD>
+		<TD align=left>Functions for misc testing (e.g., stress-testing memory manager)</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/mohqueue.html">MOHQUEUE</a></TD>
+		<TD align=left>Music on hold queuing system</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/mqtt.html">MQTT</a></TD>
+		<TD align=left>MQTT connector for bi-directional publish-subscribe communication</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/mqueue.html">MQUEUE</a></TD>
+		<TD align=left>Message queue system for config file</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/msilo.html">MSILO</a></TD>
+		<TD align=left>SIP message silo module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/msrp.html">MSRP</a></TD>
+		<TD align=left>Embedded MSRP relay (RFC4975 and RFC4976)</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/mtree.html">MTREE</a></TD>
+		<TD align=left>Generic memory caching system using tree indexes</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a name="N"></a><a href="modules/nathelper.html">NATHELPER</a></TD>
+		<TD align=left>NAT traversal module - signaling functions</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/nats.html">NATS</a></TD>
+		<TD align=left>NATS connector - PubSub messaging system</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/nat_traversal.html">NAT_TRAVERSAL</a></TD>
+		<TD align=left>Alternative NAT traversal module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/ndb_cassandra.html">NDB_CASSANDRA</a></TD>
+		<TD align=left>Config connector to CASSANDRA NoSQL database engine</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/ndb_mongodb.html">NDB_MONGODB</a></TD>
+		<TD align=left>Config connector to MongoDB NoSQL database engine</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/ndb_redis.html">NDB_REDIS</a></TD>
+		<TD align=left>Config connector to REDIS NoSQL database engine</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/nghttp2.html">NGHTTP2</a></TD>
+		<TD align=left>HTTP2 server module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/nosip.html">NOSIP</a></TD>
+		<TD align=left>Handle non-sip messages received by SIP workers via event_route</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/nsq.html">NSQ</a></TD>
+		<TD align=left>NSQ consumer for configuration file</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a name="O"></a><a href="modules/osp.html">OSP</a></TD>
+		<TD align=left>OSP peering module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/outbound.html">OUTBOUND</a></TD>
+		<TD align=left>SIP Outbound implementation</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a name="P"></a><a href="modules/p_usrloc.html">P_USRLOC</a></TD>
+		<TD align=left>Partitioned and distributed user location services</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+	<TR>
+		<TD align=left><a href="modules/path.html">PATH</a></TD>
+		<TD align=left>Path support for SIP loadbalancer</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/pdb.html">PDB</a></TD>
+		<TD align=left>Number portability module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/pdt.html">PDT</a></TD>
+		<TD align=left>Prefix-to-Domain translator module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/peering.html">PEERING</a></TD>
+		<TD align=left>RADIUS peering module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/peerstate.html">PEERSTATE</a></TD>
+		<TD align=left>Registration and call states for peers</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/permissions.html">PERMISSIONS</a></TD>
+		<TD align=left>Permissions control module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/phonenum.html">PHONENUM</a></TD>
+		<TD align=left>Phone number lookup and normalization using libphonenumber</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/pike.html">PIKE</a></TD>
+		<TD align=left>Flood detector module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/pipelimit.html">PIPELIMIT</a></TD>
+		<TD align=left>Traffic shaping policies</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/posops.html">POSOPS</a></TD>
+		<TD align=left>Operations with position in the message buffer</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/prefix_route.html">PREFIX_ROUTE</a></TD>
+		<TD align=left>Execute config file route blocks based on prefix</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/presence.html">PRESENCE</a></TD>
+		<TD align=left>Presence server module - common API</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/presence_conference.html">PRESENCE_CONFERENCE</a></TD>
+		<TD align=left>Extension to Presence server for conference events handling</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/presence_dialoginfo.html">PRESENCE_DIALOGINFO</a></TD>
+		<TD align=left>Extension to Presence server for Dialog Info</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/presence_dfks.html">PRESENCE_DFKS</a></TD>
+		<TD align=left>Extension to Presence server for Device FeatureKey Synchronization</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/presence_mwi.html">PRESENCE_MWI</a></TD>
+		<TD align=left>Extension to Presence server for Message Waiting Indication</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/presence_profile.html">PRESENCE_PROFILE</a></TD>
+		<TD align=left>Presence server module - user profile extensions - RFC6080</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/presence_xml.html">PRESENCE_XML</a></TD>
+		<TD align=left>Presence server module - presence &amp; watcher info and XCAP</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/presence_reginfo.html">PRESENCE_REGINFO</a></TD>
+		<TD align=left>Extension to Presence server for registration info replication (RFC3680)</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/print.html">PRINT</a></TD>
+		<TD align=left>Basic sample of a module (devel)</TD>
+		<TD align=center><span class="kmodser">from-ser</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/print_lib.html">PRINT_LIB</a></TD>
+		<TD align=left>Basic sample of a module with internal lib dependency (devel)</TD>
+		<TD align=center><span class="kmodser">from-ser</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/ptimer.html">PTIMER</a></TD>
+		<TD align=left>Execute config route blocks on precise-timer basis</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/pua.html">PUA</a></TD>
+		<TD align=left>Common API for presence user agent client</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/pua_bla.html">PUA_BLA</a></TD>
+		<TD align=left>BLA extension for PUA</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/pua_dialoginfo.html">PUA_DIALOGINFO</a></TD>
+		<TD align=left>Dialog Info extension for PUA</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/pua_json.html">PUA_JSON</a></TD>
+		<TD align=left>PUA extensions using JSON documents</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/pua_reginfo.html">PUA_REGINFO</a></TD>
+		<TD align=left>Extension to PUA server for registration info replication (RFC3680)</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/pua_rpc.html">PUA_RPC</a></TD>
+		<TD align=left>RPC extensions for PUA</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/pua_usrloc.html">PUA_USRLOC</a></TD>
+		<TD align=left>USRLOC extension for PUA</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/pua_xmpp.html">PUA_XMPP</a></TD>
+		<TD align=left>XMPP extension for PUA (SIMPLE-XMPP presence gateway)</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/purple.html">PURPLE</a></TD>
+		<TD align=left>Multi-protocol gateway using Purple library</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/pv.html">PV</a></TD>
+		<TD align=left>Module holding Pseudo-Variables</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/pv_headers.html">PV_HEADERS</a></TD>
+		<TD align=left>Header management for offload processing and/or modifications</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/pvtpl.html">PVTPL</a></TD>
+		<TD align=left>Render template files with pseudo-variables</TD>
+		<TD align=center><span class="kmodold">old</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a name="Q"></a><a href="modules/qos.html">QOS</a></TD>
+		<TD align=left>QOS control API</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a name="R"></a><a href="modules/rabbitmq.html">RABBITMQ</a></TD>
+		<TD align=left>RabbitMQ client for configuration file</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/ratelimit.html">RATELIMIT</a></TD>
+		<TD align=left>Traffic shaping module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/regex.html">REGEX</a></TD>
+		<TD align=left>Regular expression matching using PCRE</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/registrar.html">REGISTRAR</a></TD>
+		<TD align=left>SIP Registrar implementation module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/rls.html">RLS</a></TD>
+		<TD align=left>Resource List Server implementation</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/rr.html">RR</a></TD>
+		<TD align=left>Record-Route and Route module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/rtimer.html">RTIMER</a></TD>
+		<TD align=left>Execute config route blocks on timer basis</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/rtjson.html">RTJSON</a></TD>
+		<TD align=left>SIP routing based on JSON API</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/rtp_media_server.html">RTP_MEDIA_SERVER</a></TD>
+		<TD align=left>RTP media server implementation</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/rtpengine.html">RTPENGINE</a></TD>
+		<TD align=left>RTPEngine media relay control functions</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/rtpproxy.html">RTPPROXY</a></TD>
+		<TD align=left>RTPProxy media relay control functions</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left></a><a href="modules/ruxc.html">RUXC</a></TD>
+		<TD align=left>Utility functions based on libruxc</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a name="S"></a><a href="modules/sanity.html">SANITY</a></TD>
+		<TD align=left>SIP message formatting sanity checks</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/sca.html">SCA</a></TD>
+		<TD align=left>Shared Call Appearances</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/sctp.html">SCTP</a></TD>
+		<TD align=left>SCTP Transport Layer</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/sdpops.html">SDPOPS</a></TD>
+		<TD align=left>SDP operations</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/seas.html">SEAS</a></TD>
+		<TD align=left>SIP Express Application Server (interface module)</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/secsipid.html">SECSIPID</a></TD>
+		<TD align=left>Secure SIP/Telephony Identity (STIR/SHAKEN) extensions</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/secsipid_proc.html">SECSIPID_PROC</a></TD>
+		<TD align=left>SECSIPID per-process API functions</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/secfilter.html">SECFILTER</a></TD>
+		<TD align=left>SIP securty filtering rules</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/sipcapture.html">SIPCAPTURE</a></TD>
+		<TD align=left>SIP capture server module, used in Homer project</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/sipdump.html">SIPDUMP</a></TD>
+		<TD align=left>Save SIP traffic and associated runtime attributes</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/sipp.html">SIPP</a></TD>
+		<TD align=left>SIPP control module</TD>
+		<TD align=center><span class="kmodnew">new</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/siprepo.html">SIPREPO</a></TD>
+		<TD align=left>SIP message repository</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/sipt.html">SIPT</a></TD>
+		<TD align=left>SIP-T and SIP-I operations</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/siptrace.html">SIPTRACE</a></TD>
+		<TD align=left>SIP traffic tracing module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/siputils.html">SIPUTILS</a></TD>
+		<TD align=left>SIP utilities</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/sl.html">SL</a></TD>
+		<TD align=left>Stateless replier module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/slack.html">SLACK</a></TD>
+		<TD align=left>Send messages to Slack channels</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/sms.html">SMS</a></TD>
+		<TD align=left>SIP-to-SMS IM gateway module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/smsops.html">SMSOPS</a></TD>
+		<TD align=left>Tools for handling SMS packets in SIP messages</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/snmpstats.html">SNMPStats</a></TD>
+		<TD align=left>SNMP interface for statistics module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/speeddial.html">SPEEDDIAL</a></TD>
+		<TD align=left>Per-user speed-dial controller module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/sqlops.html">SQLOPS</a></TD>
+		<TD align=left>SQL operations</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/ss7ops.html">SS7OPS</a></TD>
+		<TD align=left>JSON Operations for SS7 over HEP</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/sst.html">SST</a></TD>
+		<TD align=left>SIP Session Timer support</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/statistics.html">STATISTICS</a></TD>
+		<TD align=left>Script statistics support</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/statsc.html">STATSC</a></TD>
+		<TD align=left>Statistics collector providing reports</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/statsd.html">STATSD</a></TD>
+		<TD align=left>Connector for statsd application</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/stirshaken.html">STIRSHAKEN</a></TD>
+		<TD align=left>STIR/SHAKEN implementation using libstirshaken</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/stun.html">STUN</a></TD>
+		<TD align=left>STUN requirements for SIP outbound</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/sworker.html">SWORKER</a></TD>
+		<TD align=left>Specialised SIP worker processing</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/systemdops.html">SYSTEMDOPS</a></TD>
+		<TD align=left>Provide integration with systemd</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a name="T"></a><a href="modules/tcpops.html">TCPOPS</a></TD>
+		<TD align=left>Options to tune TCP connections at runtime</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/textops.html">TEXTOPS</a></TD>
+		<TD align=left>Text operations module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/textopsx.html">TEXTOPSX</a></TD>
+		<TD align=left>Extra text operations</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/timer.html">TIMER</a></TD>
+		<TD align=left>Execute routing blocks on core timers</TD>
+		<TD align=center><span class="kmodser">from-ser</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/tls.html">TLS</a></TD>
+		<TD align=left>TLS operations module using libssl</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/tlsa.html">TLSA</a></TD>
+		<TD align=left>TLS operations module with static linked libssl</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/tls_wolfssl.html">TLS_WOLFSSL</a></TD>
+		<TD align=left>TLS operations module using wolfssl</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/tm.html">TM</a></TD>
+		<TD align=left>Transaction (stateful) module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/tmrec.html">TMREC</a></TD>
+		<TD align=left>Match time recurrences defined based on RFC2445</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/tmx.html">TMX</a></TD>
+		<TD align=left>Transaction management extenstions module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/topoh.html">TOPOH</a></TD>
+		<TD align=left>Topology hiding module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/topos.html">TOPOS</a></TD>
+		<TD align=left>Topology stripping module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/topos_htable.html">TOPOS_HTABLE</a></TD>
+		<TD align=left>HTable backend for topos module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/topos_redis.html">TOPOS_REDIS</a></TD>
+		<TD align=left>Redis backend for topos module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/tsilo.html">TSILO</a></TD>
+		<TD align=left>Transaction storage container for dynamic new branches</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a name="U"></a><a href="modules/uac.html">UAC</a></TD>
+		<TD align=left>UAC functionalies (FROM mangling and UAC auth)</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/uac_redirect.html">UAC_REDIRECT</a></TD>
+		<TD align=left>UAC redirection functionality</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/uid_auth_db.html">UID_AUTH_DB</a></TD>
+		<TD align=left>Authentication module using unique ids</TD>
+		<TD align=center><span class="kmodser">from-ser</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/uid_avp_db.html">UID_AVP_DB</a></TD>
+		<TD align=left>AVP database operations using unique ids</TD>
+		<TD align=center><span class="kmodser">from-ser</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/uid_domain.html">UID_DOMAIN</a></TD>
+		<TD align=left>Domains management using unique ids</TD>
+		<TD align=center><span class="kmodser">from-ser</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/uid_gflags.html">UID_GFLAGS</a></TD>
+		<TD align=left>Global attributes and flags using unique ids</TD>
+		<TD align=center><span class="kmodser">from-ser</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/uid_uri_db.html">UID_URI_DB</a></TD>
+		<TD align=left>Database URI operations using unique ids</TD>
+		<TD align=center><span class="kmodser">from-ser</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/uri_db.html">URI_DB</a></TD>
+		<TD align=left>URI operations with database support module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/userblocklist.html">USERBLOCKLIST</a></TD>
+		<TD align=left>User specific blocklists</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/usrloc.html">USRLOC</a></TD>
+		<TD align=left>User location implementation module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/utils.html">UTILS</a></TD>
+		<TD align=left>A set of useful functions</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/uuid.html">UUID</a></TD>
+		<TD align=left>Unique string value generator using libuuid</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a name="W"></a><a href="modules/websocket.html">WEBSOCKET</a></TD>
+		<TD align=left>WebSocket transport layer</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a name="X"></a><a href="modules/xcap_client.html">XCAP_CLIENT</a></TD>
+		<TD align=left>XCAP client implementation</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/xcap_server.html">XCAP_SERVER</a></TD>
+		<TD align=left>XCAP server implementation</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/xhttp.html">XHTTP</a></TD>
+		<TD align=left>Basic HTTP request handling server</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/xhttp_pi.html">XHTTP_PI</a></TD>
+		<TD align=left>Embedded provisioning interface over HTTP</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/xhttp_prom.html">XHTTP_PROM</a></TD>
+		<TD align=left>XHTTP Promotheus metrics</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/xhttp_rpc.html">XHTTP_RPC</a></TD>
+		<TD align=left>RPC commands handling over HTTP</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/xlog.html">XLOG</a></TD>
+		<TD align=left>Advanced logger module</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/xmlops.html">XMLOPS</a></TD>
+		<TD align=left>XML operations in config file using XPATH</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/xmlrpc.html">XMLRPC</a></TD>
+		<TD align=left>XMLRPC connector for RPC interface</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/xmpp.html">XMPP</a></TD>
+		<TD align=left>SIP-to-XMPP Gateway (SIP to Jabber/Google Talk)</TD>
+		<TD align=center><span class="kmodold">released</span></TD>
+	</TR>
+	<TR>
+		<TD align=left><a href="modules/xprint.html">XPRINT</a></TD>
+		<TD align=left>Functions for printing messages with specifiers</TD>
+		<TD align=center><span class="kmodser">from-ser</span></TD>
+	</TR>
+	<TR>
+		<TD align=center style="text-align:center" colspan=3>
+			- <a href="#A">A</a> - <a href="#B">B</a> - <a href="#C">C</a> - <a href="#D">D</a> - <a href="#E">E</a> - <a href="#F">F</a>
+			- <a href="#G">G</a> - <a href="#H">H</a> - <a href="#I">I</a> - <a href="#J">J</a> - <a href="#K">K</a> - <a href="#L">L</a>
+			- <a href="#M">M</a> - <a href="#N">N</a> - <a href="#O">O</a> - <a href="#P">P</a> - <a href="#Q">Q</a> - <a href="#R">R</a>
+			- <a href="#S">S</a> - <a href="#T">T</a> - <a href="#U">U</a> - <a href="#V">V</a> - <a href="#W">W</a> - <a href="#X">X</a>
+			- <a href="#Y">Y</a> - <a href="#Z">Z</a> -
+		</TD>
+	</TR>
+
+</TABLE>
+
+</BODY>
+</HTML>
