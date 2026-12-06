@@ -6,6 +6,10 @@ Exported functions:
 
 * [KSR.dialog.dlg_bridge\(\)](#ksrdialogdlg_bridge)
 * [KSR.dialog.dlg_bye\(\)](#ksrdialogdlg_bye)
+* [KSR.dialog.dlg_child_bye\(\)](#ksrdialogdlg_child_bye)
+* [KSR.dialog.dlg_child_get_parent\(\)](#ksrdialogdlg_child_get_parent)
+* [KSR.dialog.dlg_child_new_call\(\)](#ksrdialogdlg_child_new_call)
+* [KSR.dialog.dlg_child_req_within\(\)](#ksrdialogdlg_child_req_within)
 * [KSR.dialog.dlg_db_load_callid\(\)](#ksrdialogdlg_db_load_callid)
 * [KSR.dialog.dlg_db_load_extra\(\)](#ksrdialogdlg_db_load_extra)
 * [KSR.dialog.dlg_get\(\)](#ksrdialogdlg_get)
@@ -61,6 +65,38 @@ int KSR.dialog.dlg_bye(str "side");
 ```
 
 * 📖[kamailio.cfg::function::dlg_bye\(\)](https://kamailio.org/docs/modules/devel/modules/dialog.html#dialog.f.dlg_bye)
+
+## KSR.dialog.dlg_child_bye ##
+
+```cpp
+int KSR.dialog.dlg_child_bye(str "handle", str "headers");
+```
+
+* 📖[kamailio.cfg::function::dlg_child_bye\(\)](https://kamailio.org/docs/modules/devel/modules/dialog.html#dialog.f.dlg_child_bye)
+
+## KSR.dialog.dlg_child_get_parent ##
+
+```cpp
+int KSR.dialog.dlg_child_get_parent(str "pvname");
+```
+
+* 📖[kamailio.cfg::function::dlg_child_get_parent\(\)](https://kamailio.org/docs/modules/devel/modules/dialog.html#dialog.f.dlg_child_get_parent)
+
+## KSR.dialog.dlg_child_new_call ##
+
+```cpp
+int KSR.dialog.dlg_child_new_call(str "ruri", str "nexthop", str "send_socket", str "headers", str "body", str "pvname");
+```
+
+* 📖[kamailio.cfg::function::dlg_child_new_call\(\)](https://kamailio.org/docs/modules/devel/modules/dialog.html#dialog.f.dlg_child_new_call)
+
+## KSR.dialog.dlg_child_req_within ##
+
+```cpp
+int KSR.dialog.dlg_child_req_within(str "handle", str "method", str "headers", str "content_type", str "content");
+```
+
+* 📖[kamailio.cfg::function::dlg_child_req_within\(\)](https://kamailio.org/docs/modules/devel/modules/dialog.html#dialog.f.dlg_child_req_within)
 
 ## KSR.dialog.dlg_db_load_callid ##
 
