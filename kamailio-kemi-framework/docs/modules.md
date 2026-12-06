@@ -401,6 +401,10 @@ Exported functions:
 
 * [KSR.dialog.dlg_bridge\(\)](modules/dialog/dialog.md#ksrdialogdlg_bridge)
 * [KSR.dialog.dlg_bye\(\)](modules/dialog/dialog.md#ksrdialogdlg_bye)
+* [KSR.dialog.dlg_child_bye\(\)](modules/dialog/dialog.md#ksrdialogdlg_child_bye)
+* [KSR.dialog.dlg_child_get_parent\(\)](modules/dialog/dialog.md#ksrdialogdlg_child_get_parent)
+* [KSR.dialog.dlg_child_new_call\(\)](modules/dialog/dialog.md#ksrdialogdlg_child_new_call)
+* [KSR.dialog.dlg_child_req_within\(\)](modules/dialog/dialog.md#ksrdialogdlg_child_req_within)
 * [KSR.dialog.dlg_db_load_callid\(\)](modules/dialog/dialog.md#ksrdialogdlg_db_load_callid)
 * [KSR.dialog.dlg_db_load_extra\(\)](modules/dialog/dialog.md#ksrdialogdlg_db_load_extra)
 * [KSR.dialog.dlg_get\(\)](modules/dialog/dialog.md#ksrdialogdlg_get)
