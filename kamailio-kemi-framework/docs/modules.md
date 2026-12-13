@@ -752,6 +752,16 @@ Exported functions:
 * [KSR.ims_qos.Rx_AAR\(\)](modules/ims_qos/ims_qos.md#ksrims_qosrx_aar)
 * [KSR.ims_qos.Rx_AAR_Register\(\)](modules/ims_qos/ims_qos.md#ksrims_qosrx_aar_register)
 
+## ims_qos_n5 ##
+
+* 📖[kamailio.cfg::module::ims_qos_n5.html](https://kamailio.org/docs/modules/devel/modules/ims_qos_n5.html)
+
+Exported functions:
+
+* [KSR.ims_qos_n5.N5_create\(\)](modules/ims_qos_n5/ims_qos_n5.md#ksrims_qos_n5n5_create)
+* [KSR.ims_qos_n5.N5_create_sid\(\)](modules/ims_qos_n5/ims_qos_n5.md#ksrims_qos_n5n5_create_sid)
+* [KSR.ims_qos_n5.N5_notification\(\)](modules/ims_qos_n5/ims_qos_n5.md#ksrims_qos_n5n5_notification)
+
 ## ims_registrar_scscf ##
 
 * 📖[kamailio.cfg::module::ims_registrar_scscf.html](https://kamailio.org/docs/modules/devel/modules/ims_registrar_scscf.html)
@@ -1801,6 +1811,14 @@ Exported functions:
 Exported functions:
 
 * [KSR.sipjson.sj_serialize\(\)](modules/sipjson/sipjson.md#ksrsipjsonsj_serialize)
+
+## siprec ##
+
+* 📖[kamailio.cfg::module::siprec.html](https://kamailio.org/docs/modules/devel/modules/siprec.html)
+
+Exported functions:
+
+* [KSR.siprec.siprec_start_recording\(\)](modules/siprec/siprec.md#ksrsiprecsiprec_start_recording)
 
 ## siprepo ##
 
