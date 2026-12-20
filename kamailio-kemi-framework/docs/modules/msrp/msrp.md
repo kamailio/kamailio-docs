@@ -13,6 +13,8 @@ Exported functions:
 * [KSR.msrp.relay_flags\(\)](#ksrmsrprelay_flags)
 * [KSR.msrp.reply\(\)](#ksrmsrpreply)
 * [KSR.msrp.reply_flags\(\)](#ksrmsrpreply_flags)
+* [KSR.msrp.send\(\)](#ksrmsrpsend)
+* [KSR.msrp.send_con\(\)](#ksrmsrpsend_con)
 * [KSR.msrp.set_dst\(\)](#ksrmsrpset_dst)
 
 ## KSR.msrp.cmap_lookup ##
@@ -86,6 +88,22 @@ int KSR.msrp.reply_flags(int rtflags);
 ```
 
 * 📖[kamailio.cfg::function::reply_flags\(\)](https://kamailio.org/docs/modules/devel/modules/msrp.html#msrp.f.reply_flags)
+
+## KSR.msrp.send ##
+
+```cpp
+int KSR.msrp.send(str "tpath", str "fpath", str "hdrs", str "body");
+```
+
+* 📖[kamailio.cfg::function::send\(\)](https://kamailio.org/docs/modules/devel/modules/msrp.html#msrp.f.send)
+
+## KSR.msrp.send_con ##
+
+```cpp
+int KSR.msrp.send_con(int conid, str "tpath", str "fpath", str "hdrs", str "body");
+```
+
+* 📖[kamailio.cfg::function::send_con\(\)](https://kamailio.org/docs/modules/devel/modules/msrp.html#msrp.f.send_con)
 
 ## KSR.msrp.set_dst ##
 
