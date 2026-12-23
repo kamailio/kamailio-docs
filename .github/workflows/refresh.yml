@@ -44,7 +44,7 @@ jobs:
           commit_message: 'kamailio-kemi-framework: update KEMI exports'
 
       - name: Create pull request
-        uses: devops-infra/action-pull-request@v1.4.0
+        uses: devops-infra/action-pull-request@v1.4.1
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           repository_path: ./kamailio-docs
