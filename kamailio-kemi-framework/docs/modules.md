@@ -1948,6 +1948,16 @@ Exported functions:
 
 * [KSR.slack.slack_send\(\)](modules/slack/slack.md#ksrslackslack_send)
 
+## smsops ##
+
+* 📖[kamailio.cfg::module::smsops.html](https://kamailio.org/docs/modules/devel/modules/smsops.html)
+
+Exported functions:
+
+* [KSR.smsops.cpim_build\(\)](modules/smsops/smsops.md#ksrsmsopscpim_build)
+* [KSR.smsops.cpim_parse\(\)](modules/smsops/smsops.md#ksrsmsopscpim_parse)
+* [KSR.smsops.imdn_build\(\)](modules/smsops/smsops.md#ksrsmsopsimdn_build)
+
 ## speeddial ##
 
 * 📖[kamailio.cfg::module::speeddial.html](https://kamailio.org/docs/modules/devel/modules/speeddial.html)
